@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abacería Ohana | Cervezas, Vinos &amp; Tapas en San Fernando, Cádiz</title>
+  <meta name="description" content="Abacería Ohana en Calle Tarantos, San Fernando (Cádiz). Desayunos, ibéricos, quesos, conservas, cervezas y vinos en un ambiente acogedor." />
+  <link rel="icon" type="image/png" href="assets/img/logo-ohana.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/img/logo-ohana.png" alt="Logo Abacería Ohana" class="nav-logo" width="46" height="46" />
+        <span class="brand-text">Abacería <strong>Ohana</strong></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#carta">Carta</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#reservas" class="btn btn-sm">Reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">San Fernando, Cádiz · C/ Tarantos, Local 14</span>
+        <h1>Cervezas, vinos y el sabor de la abacería tradicional</h1>
+        <p>Un espacio acogedor y moderno para disfrutar de grandes desayunos, ibéricos al corte, conservas seleccionadas y las mejores tardes en buena compañía.</p>
+        <div class="hero-actions">
+          <a href="#carta" class="btn">Ver la carta</a>
+          <a href="tel:+34693707703" class="btn btn-outline">Llamar: 693 70 77 03</a>
+        </div>
+        <div class="hero-meta">
+          <span>★ 4,5 / 5 en Google (64 reseñas)</span>
+          <span>• Terraza exterior</span>
+          <span>• Se admiten reservas</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow dark">Nuestra esencia</span>
+          <h2>Tradición gaditana con trato familiar</h2>
+          <p>En <strong>Abacería Ohana</strong> cuidamos cada detalle: desde el café de la mañana hasta la última copa del fin de semana. Contamos con barra, servicio en mesa, terraza y acceso adaptado para todos nuestros clientes.</p>
+          <ul class="feature-list">
+            <li>✓ Desayunos, brunch, almuerzos y cenas</li>
+            <li>✓ Acceso, aparcamiento y aseos adaptados</li>
+            <li>✓ Wi-Fi gratuito y pago con tarjeta o NFC</li>
+            <li>✓ Ideal para familias, grupos o ir a tu aire</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Horario de apertura</h3>
+          <ul class="hours-list">
+            <li><span>Lunes</span><span class="closed">Cerrado</span></li>
+            <li><span>Mar – Mié</span><span>08:00–16:00 / 18:00–23:00</span></li>
+            <li><span>Jueves</span><span>08:00–16:00 / 18:00–02:00</span></li>
+            <li><span>Vie – Sáb</span><span>08:00–02:00</span></li>
+            <li><span>Domingo</span><span>08:00–18:00</span></li>
+          </ul>
+          <p class="hours-note">La carta y el horario de terraza o reparto pueden variar según temporada.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="carta">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow dark">Carta completa</span>
+          <h2>Nuestros productos</h2>
+          <p>Filtra por categoría, excluye alérgenos o pulsa en cualquier producto para ver toda su información.</p>
+        </div>
+
+        <div class="filters-bar">
+          <div class="category-filters" id="categoryFilters"></div>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="Buscar plato, ingrediente o bebida..." aria-label="Buscar en la carta" />
+          </div>
+        </div>
+
+        <div class="allergen-bar" id="allergenFilters">
+          <span class="allergen-label">Ocultar con alérgeno:</span>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reservas">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow dark">Reservas</span>
+          <h2>Reserva tu mesa en Abacería Ohana</h2>
+          <p>Admitimos reservas para desayunos, comidas, cenas y grupos. Envíanos tu solicitud por WhatsApp o llámanos directamente para confirmar al instante.</p>
+          <p class="contact-line"><strong>Teléfono:</strong> <a href="tel:+34693707703">693 70 77 03</a></p>
+          <p class="contact-line"><strong>Dirección:</strong> C/ Tarantos, Local 14, 11100 San Fernando, Cádiz</p>
+        </div>
+        <form class="reserve-form" id="reserveForm">
+          <div class="form-row">
+            <label>Nombre
+              <input type="text" name="nombre" required placeholder="Tu nombre" />
+            </label>
+            <label>Teléfono
+              <input type="tel" name="telefono" required placeholder="600 000 000" />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Fecha
+              <input type="date" name="fecha" required />
+            </label>
+            <label>Hora
+              <input type="time" name="hora" required />
+            </label>
+            <label>Personas
+              <input type="number" name="personas" min="1" max="20" value="2" required />
+            </label>
+          </div>
+          <label>Notas (alergias, terraza, etc.)
+            <textarea name="notas" rows="3" placeholder="Opcional"></textarea>
+          </label>
+          <button type="submit" class="btn btn-full">Solicitar reserva por WhatsApp</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ubicacion">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow dark">Dónde estamos</span>
+          <h2>Encuéntranos en San Fernando</h2>
+          <p>C/ Tarantos, Local 14, 11100 San Fernando, Cádiz</p>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            title="Mapa Abacería Ohana"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Abacer%C3%ADa+Ohana,+C/+Tarantos,+11100+San+Fernando,+C%C3%A1diz&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo-ohana.png" alt="Abacería Ohana" width="40" height="40" />
+        <div>
+          <strong>Abacería Ohana</strong>
+          <p>C/ Tarantos, Local 14, 11100 San Fernando, Cádiz</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+34693707703">693 70 77 03</a>
+        <a href="#carta">Carta</a>
+        <a href="#reservas">Reservas</a>
+      </div>
+      <p class="copyright">© 2026 Abacería Ohana. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Ventana modal interactiva de producto -->
+  <div class="modal-overlay" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar ventana">&times;</button>
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="modal-category" id="modalCategory"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-description" id="modalDescription"></p>
+        <div class="modal-allergens-wrap" id="modalAllergensWrap">
+          <span class="modal-subtitle">Alérgenos orientativos:</span>
+          <div class="modal-allergens" id="modalAllergens"></div>
+        </div>
+        <p class="modal-note">Para confirmar ingredientes o disponibilidad, consulta con nuestro personal en barra o mesa.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
